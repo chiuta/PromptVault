@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "promptvault",
   "name": "PromptVault — Free AI Prompt Library",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
-  "description": "Free library of 500+ professional AI prompts across 62 categories. No account, no payment — copy and use instantly.",
+  "version": "2.4.0",
+  "updated": "2026-11-29",
+  "description": "Free library of 500+ professional AI prompts across 63 categories. No account, no payment — copy and use instantly.",
   "egress": [],
   "permissions": [
     "clipboard",
@@ -16,8 +16,8 @@
     "__t",
     "promptvault.lang"
   ],
-  "sizeBytes": 1667181,
-  "sha256": "bd7797eb32dad64a811d3a19b0f1351af3195442042b8df4d6a6ec1ce9d4d454",
+  "sizeBytes": 1701552,
+  "sha256": "36deedbabef087d5d85a94e8a80ccc3f0d4ebd215c4bf8235d7853b1753ec4a9",
   "csp": {
     "present": true,
     "directives": {

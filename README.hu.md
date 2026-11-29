@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.3.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.4.0 · **Utolsó frissítés:** 2026-11-29
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar** + további 8
 
@@ -14,14 +14,14 @@ Ingyenes MI-prompt-könyvtár egyetlen HTML-fájlban, kereséssel, kategóriákk
 
 ## Mi ez
 
-A PromptVault a mesterséges intelligencia eszközeihez készült promptok könyvtára, kategóriák szerint rendezve (írás, marketing, videó és hang, dizájn, programozás stb.). Az alkalmazás „About” oldala szerint több mint 500 promptot tartalmaz 62 kategóriában. Az egész egyetlen `index.html` fájl, fiók és fizetés nélkül; a promptot egy kattintással másolod, és a kedvenc MI-eszközödbe illeszted.
+A PromptVault a mesterséges intelligencia eszközeihez készült promptok könyvtára, kategóriák szerint rendezve (írás, marketing, videó és hang, dizájn, programozás stb.). Az alkalmazás „About” oldala szerint több mint 500 promptot tartalmaz 63 kategóriában. Az egész egyetlen `index.html` fájl, fiók és fizetés nélkül; a promptot egy kattintással másolod, és a kedvenc MI-eszközödbe illeszted.
 
 ## Funkciók
 
 - Keresés a promptok között, a **Ctrl+K** (vagy Cmd+K) gyorsbillentyűvel, amely a kurzort a keresőmezőbe viszi.
 - Navigáció kategóriák és alkategóriák szerint egy oldalpanelen (keskeny képernyőn a ☰ gombbal nyílik meg).
 - Rendezés: „Default”, „A→Z”, „Z→A”.
-- **[PLACEHOLDER] kitöltése** a prompt ablakában: mind az 502 prompt tartalmaz `[TOPIC]`-szerű helyőrzőket; a „Töltsd ki a helyeket” panel mindegyikhez létrehoz egy mezőt, az előnézet élőben frissül, a „Copy prompt” pedig a kitöltött szöveget másolja (az értékeket sehol sem tárolja).
+- **[PLACEHOLDER] kitöltése** a prompt ablakában: mind az 526 prompt tartalmaz `[TOPIC]`-szerű helyőrzőket; a „Töltsd ki a helyeket” panel mindegyikhez létrehoz egy mezőt, az előnézet élőben frissül, a „Copy prompt” pedig a kitöltött szöveget másolja (az értékeket sehol sem tárolja).
 - **Válasz a felület nyelvén** (angoltól eltérő nyelvek): a prompt ablakában egy beállítás, amely a végére hozzáfűzi a „Please write your answer in <nyelv>.” mondatot; maga a prompt angol marad. Az új szövegek mind a 16 nyelvre le vannak fordítva.
 - **Copy prompt** (Prompt másolása) gomb minden prompt részletes ablakában, valamint **Copy** gomb a kártyán.
 - Világos / sötét téma (☀️ Light / 🌙 Dark gomb); első indításkor a rendszer beállítását követi.
@@ -71,7 +71,7 @@ Audit: 2026-10-10 — a README hálózatra és tárolásra vonatkozó állítás
 Alexio — Alexandru-Ionuț Chiuță. Elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
-A PromptVault egyfájlos, kliensoldali MI-prompt-könyvtár (a „Névjegy” oldala szerint 500+ prompt 62 kategóriában) kereséssel (Ctrl+K), rendezéssel, egykattintásos másolással, világos/sötét témával és 16 felületi nyelvvel. A localStorage-ban csak a témát, az oldalsáv szélességét, a nyelvet és a kedvencek listáját tárolja, és nem tölt be harmadik fél erőforrásokat; a külső hivatkozások csak kattintásra nyílnak meg. Letöltve offline is működik; az opcionális PWA-funkcióhoz HTTPS kell. MIT licenc.
+A PromptVault egyfájlos, kliensoldali MI-prompt-könyvtár (a „Névjegy” oldala szerint 500+ prompt 63 kategóriában) kereséssel (Ctrl+K), rendezéssel, egykattintásos másolással, világos/sötét témával és 16 felületi nyelvvel. A localStorage-ban csak a témát, az oldalsáv szélességét, a nyelvet és a kedvencek listáját tárolja, és nem tölt be harmadik fél erőforrásokat; a külső hivatkozások csak kattintásra nyílnak meg. Letöltve offline is működik; az opcionális PWA-funkcióhoz HTTPS kell. MIT licenc.
 
 ## Előzmények / Changelog
 
@@ -103,6 +103,6 @@ fff-kit 1.1.4: érintési célok és minimális szövegméret; érintési célok
 - Prompt ablak: a `[PLACEHOLDER]`-ek interaktív kitöltése (másolás a kitöltött értékekkel) és „válasz a felület nyelvén” beállítás, 15 nyelven; Chromiumban tesztelve (előnézet, vágólap, 360 px vízszintes görgetés nélkül).
 - CSP: `script-src` SHA-256 hash alapján, `'unsafe-inline'` nélkül.
 - A HTML 23 `onclick`/`onchange` attribútumát egy delegált eseményfigyelő (`data-act`) váltotta fel; a viselkedés változatlan (ellenőrizve: menü, keresés, prompt ablak, másolás, nyelv, témák, jogi ablakok).
-- Az oldalsáv számlálói (kategóriák és alkategóriák) most már az aktív keresést követik, így megegyeznek a megjelenített eredményekkel; keresés nélkül az összesített értékek maradnak (502 prompt, 62 kategória, 162 alkategória).
-- Az angoltól eltérő nyelveken lefordított megjegyzés jelenik meg: a felület le van fordítva, de a promptok szövegei angolul maradnak (az 502 prompt 14 nyelvre fordítása nem készült el).
+- Az oldalsáv számlálói (kategóriák és alkategóriák) most már az aktív keresést követik, így megegyeznek a megjelenített eredményekkel; keresés nélkül az összesített értékek maradnak (526 prompt, 63 kategória, 162 alkategória).
+- Az angoltól eltérő nyelveken lefordított megjegyzés jelenik meg: a felület le van fordítva, de a promptok szövegei angolul maradnak (az 526 prompt 14 nyelvre fordítása nem készült el).
 - `aside` az adományozó pirulához (axe: 0 szabálysértés).

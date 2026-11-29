@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Zuletzt aktualisiert:** 2026-11-22
+**Version:** 2.4.0 · **Zuletzt aktualisiert:** 2026-11-29
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar** + 8 weitere
 
@@ -14,14 +14,14 @@ Eine kostenlose Bibliothek mit KI-Prompts in einer einzigen HTML-Datei, mit Such
 
 ## Was es ist
 
-PromptVault ist eine Bibliothek von Prompts für Werkzeuge der künstlichen Intelligenz, geordnet nach Kategorien (Schreiben, Marketing, Video und Audio, Design, Programmierung usw.). Laut der „About“-Seite der App enthält sie über 500 Prompts in 62 Kategorien. Alles steckt in einer einzigen Datei `index.html`, ohne Konto und ohne Bezahlung; der Prompt wird mit einem Klick kopiert und in das bevorzugte KI-Werkzeug eingefügt.
+PromptVault ist eine Bibliothek von Prompts für Werkzeuge der künstlichen Intelligenz, geordnet nach Kategorien (Schreiben, Marketing, Video und Audio, Design, Programmierung usw.). Laut der „About“-Seite der App enthält sie über 500 Prompts in 63 Kategorien. Alles steckt in einer einzigen Datei `index.html`, ohne Konto und ohne Bezahlung; der Prompt wird mit einem Klick kopiert und in das bevorzugte KI-Werkzeug eingefügt.
 
 ## Funktionen
 
 - Suche in den Prompts, mit dem Tastenkürzel **Strg+K** (oder Cmd+K), um den Cursor ins Suchfeld zu setzen.
 - Navigation nach Kategorien und Unterkategorien in einem Seitenpanel (auf schmalen Bildschirmen öffnet es sich mit der Schaltfläche ☰).
 - Sortierung: „Default“, „A→Z“, „Z→A“.
-- **Ausfüllen von [PLACEHOLDER]n** im Prompt-Fenster: Alle 502 Prompts enthalten Platzhalter der Form `[TOPIC]`; das Panel „Lücken ausfüllen“ erzeugt für jeden ein Feld, die Vorschau aktualisiert sich live, und „Copy prompt“ kopiert den ausgefüllten Text (die Werte werden nirgends gespeichert).
+- **Ausfüllen von [PLACEHOLDER]n** im Prompt-Fenster: Alle 526 Prompts enthalten Platzhalter der Form `[TOPIC]`; das Panel „Lücken ausfüllen“ erzeugt für jeden ein Feld, die Vorschau aktualisiert sich live, und „Copy prompt“ kopiert den ausgefüllten Text (die Werte werden nirgends gespeichert).
 - **Antwort in der Sprache der Oberfläche** (Sprachen ≠ Englisch): Option im Prompt-Fenster, die am Ende den Satz „Please write your answer in <Sprache>.“ anhängt; der Prompt selbst bleibt auf Englisch. Die neuen Texte sind in alle 16 Sprachen übersetzt.
 - Schaltfläche **Copy prompt** (Prompt kopieren) im Detailfenster jedes Prompts, dazu eine Schaltfläche **Copy** auf der Karte.
 - Helles / dunkles Design (Schaltfläche ☀️ Light / 🌙 Dark); beim ersten Start wird die Systemeinstellung übernommen.
@@ -72,7 +72,7 @@ Alexio — Alexandru-Ionuț Chiuță. Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-PromptVault ist eine clientseitige Bibliothek von KI-Prompts in einer einzigen Datei (laut Info-Seite über 500 in 62 Kategorien) mit Suche (Strg+K), Sortierung, Kopieren mit einem Klick, hellem/dunklem Design und 16 Oberflächensprachen. Im localStorage werden nur Design, Seitenleistenbreite, Sprache und deine Favoritenliste gespeichert; es werden keine Ressourcen von Dritten geladen; externe Links öffnen sich nur per Klick. Funktioniert offline, wenn heruntergeladen; die optionale PWA-Funktion benötigt HTTPS. MIT-lizenziert.
+PromptVault ist eine clientseitige Bibliothek von KI-Prompts in einer einzigen Datei (laut Info-Seite über 500 in 63 Kategorien) mit Suche (Strg+K), Sortierung, Kopieren mit einem Klick, hellem/dunklem Design und 16 Oberflächensprachen. Im localStorage werden nur Design, Seitenleistenbreite, Sprache und deine Favoritenliste gespeichert; es werden keine Ressourcen von Dritten geladen; externe Links öffnen sich nur per Klick. Funktioniert offline, wenn heruntergeladen; die optionale PWA-Funktion benötigt HTTPS. MIT-lizenziert.
 
 ## Verlauf / Changelog
 
@@ -104,6 +104,6 @@ fff-kit 1.1.4: Touch-Ziele und Mindestschriftgröße; Touch-Ziele und Text korri
 - Prompt-Fenster: interaktives Ausfüllen der `[PLACEHOLDER]` (Kopieren mit den ausgefüllten Werten) und Option „in der Sprache der Oberfläche antworten“, in 15 Sprachen; in Chromium getestet (Vorschau, Zwischenablage, 360 px ohne horizontales Scrollen).
 - CSP: `script-src` per SHA-256-Hash, ohne `'unsafe-inline'`.
 - Die 23 `onclick`-/`onchange`-Attribute im HTML wurden durch einen delegierten Listener (`data-act`) ersetzt; Verhalten unverändert (geprüft: Menü, Suche, Prompt-Fenster, Kopieren, Sprache, Designs, rechtliche Fenster).
-- Die Zähler in der Seitenleiste (Kategorien und Unterkategorien) folgen jetzt der aktiven Suche und stimmen daher mit den angezeigten Ergebnissen überein; ohne Suche bleiben es die Gesamtwerte (502 Prompts, 62 Kategorien, 162 Unterkategorien).
-- In anderen Sprachen als Englisch erscheint ein übersetzter Hinweis: Die Oberfläche ist übersetzt, die Prompt-Texte bleiben aber auf Englisch (die Übersetzung der 502 Prompts in 14 Sprachen wurde nicht durchgeführt).
+- Die Zähler in der Seitenleiste (Kategorien und Unterkategorien) folgen jetzt der aktiven Suche und stimmen daher mit den angezeigten Ergebnissen überein; ohne Suche bleiben es die Gesamtwerte (526 Prompts, 63 Kategorien, 162 Unterkategorien).
+- In anderen Sprachen als Englisch erscheint ein übersetzter Hinweis: Die Oberfläche ist übersetzt, die Prompt-Texte bleiben aber auf Englisch (die Übersetzung der 526 Prompts in 14 Sprachen wurde nicht durchgeführt).
 - `aside` für die Spenden-Pille (axe: 0 Verstöße).

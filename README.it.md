@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.3.3 · **Ultimo aggiornamento:** 2026-11-22
+**Versione:** 2.4.0 · **Ultimo aggiornamento:** 2026-11-29
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar** + altre 8
 
@@ -14,14 +14,14 @@ Una libreria gratuita di prompt per l'IA, in un unico file HTML, con ricerca, ca
 
 ## Cos'è
 
-PromptVault è una libreria di prompt per strumenti di intelligenza artificiale, organizzata per categorie (scrittura, marketing, video e audio, design, programmazione ecc.). Secondo la pagina «About» dell'app, contiene oltre 500 prompt in 62 categorie. Tutto è in un unico file `index.html`, senza account e senza pagamento; il prompt si copia con un clic e si incolla nello strumento di IA preferito.
+PromptVault è una libreria di prompt per strumenti di intelligenza artificiale, organizzata per categorie (scrittura, marketing, video e audio, design, programmazione ecc.). Secondo la pagina «About» dell'app, contiene oltre 500 prompt in 63 categorie. Tutto è in un unico file `index.html`, senza account e senza pagamento; il prompt si copia con un clic e si incolla nello strumento di IA preferito.
 
 ## Funzioni
 
 - Ricerca nei prompt, con la scorciatoia **Ctrl+K** (o Cmd+K) per spostare il cursore nel campo di ricerca.
 - Navigazione per categorie e sottocategorie, in un pannello laterale (sugli schermi stretti si apre con il pulsante ☰).
 - Ordinamento: «Default», «A→Z», «Z→A».
-- **Compilazione dei [PLACEHOLDER]** nella finestra del prompt: tutti i 502 prompt contengono segnaposto del tipo `[TOPIC]`; il pannello «Completa gli spazi» genera un campo per ciascuno, l'anteprima si aggiorna in tempo reale e «Copy prompt» copia il testo compilato (i valori non vengono salvati da nessuna parte).
+- **Compilazione dei [PLACEHOLDER]** nella finestra del prompt: tutti i 526 prompt contengono segnaposto del tipo `[TOPIC]`; il pannello «Completa gli spazi» genera un campo per ciascuno, l'anteprima si aggiorna in tempo reale e «Copy prompt» copia il testo compilato (i valori non vengono salvati da nessuna parte).
 - **Risposta nella lingua dell'interfaccia** (lingue ≠ inglese): opzione nella finestra del prompt che aggiunge in fondo la frase «Please write your answer in <lingua>.»; il prompt stesso resta in inglese. I nuovi testi sono tradotti nelle 16 lingue.
 - Pulsante **Copy prompt** (Copia il prompt) nella finestra di dettaglio di ogni prompt, più un pulsante **Copy** sulla scheda.
 - Tema chiaro / scuro (pulsante ☀️ Light / 🌙 Dark); alla prima esecuzione segue la preferenza del sistema.
@@ -72,7 +72,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contatto: alexio@trom.tf
 
 ## Riepilogo
 
-PromptVault è una libreria di prompt per l'IA lato client, in un unico file (oltre 500 in 62 categorie secondo la pagina «Informazioni»), con ricerca (Ctrl+K), ordinamento, copia con un clic, tema chiaro/scuro e 16 lingue dell'interfaccia. In localStorage conserva solo tema, larghezza della barra laterale, lingua e l'elenco dei preferiti e non carica risorse di terze parti; i link esterni si aprono solo al clic. Funziona offline una volta scaricata; la funzione PWA facoltativa richiede HTTPS. Licenza MIT.
+PromptVault è una libreria di prompt per l'IA lato client, in un unico file (oltre 500 in 63 categorie secondo la pagina «Informazioni»), con ricerca (Ctrl+K), ordinamento, copia con un clic, tema chiaro/scuro e 16 lingue dell'interfaccia. In localStorage conserva solo tema, larghezza della barra laterale, lingua e l'elenco dei preferiti e non carica risorse di terze parti; i link esterni si aprono solo al clic. Funziona offline una volta scaricata; la funzione PWA facoltativa richiede HTTPS. Licenza MIT.
 
 ## Cronologia / Changelog
 
@@ -104,6 +104,6 @@ fff-kit 1.1.4: target touch e dimensione minima del testo; target touch e testo 
 - Finestra del prompt: compilazione interattiva dei `[PLACEHOLDER]` (copia con i valori inseriti) e opzione «rispondi nella lingua dell'interfaccia», in 15 lingue; testato in Chromium (anteprima, appunti, 360 px senza scorrimento orizzontale).
 - CSP: `script-src` su hash SHA-256, senza `'unsafe-inline'`.
 - I 23 attributi `onclick`/`onchange` dell'HTML sono stati sostituiti da un listener delegato (`data-act`); comportamento invariato (verificato: menu, ricerca, finestra del prompt, copia, lingua, temi, finestre legali).
-- I contatori della barra laterale (categorie e sottocategorie) seguono ora la ricerca attiva, quindi coincidono con i risultati mostrati; senza ricerca restano i totali (502 prompt, 62 categorie, 162 sottocategorie).
-- Nelle lingue diverse dall'inglese compare una nota tradotta: l'interfaccia è tradotta, ma i testi dei prompt restano in inglese (la traduzione dei 502 prompt in 14 lingue non è stata fatta).
+- I contatori della barra laterale (categorie e sottocategorie) seguono ora la ricerca attiva, quindi coincidono con i risultati mostrati; senza ricerca restano i totali (526 prompt, 63 categorie, 162 sottocategorie).
+- Nelle lingue diverse dall'inglese compare una nota tradotta: l'interfaccia è tradotta, ma i testi dei prompt restano in inglese (la traduzione dei 526 prompt in 14 lingue non è stata fatta).
 - `aside` per la pillola delle donazioni (axe: 0 violazioni).

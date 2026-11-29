@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Last updated:** 2026-11-22
+**Version:** 2.4.0 · **Last updated:** 2026-11-29
 
 **Status:** stable (2.2.0). "My prompts" (add / edit / delete / import-export JSON) has existed since 2.0.0 under the name "My templates"; 2.1.0 renames it, adds a visible "＋ Add your own prompt" button and a simple import format; 2.2.0 adds optional categories with a filter.
 
@@ -18,14 +18,14 @@ A free library of AI prompts, in a single HTML file, with search, categories and
 
 ## What it is
 
-PromptVault is a library of prompts for artificial intelligence tools, organised by category (writing, marketing, video and audio, design, programming, etc.). According to the app's "About" page, it contains over 500 prompts in 62 categories. Everything is a single `index.html` file, with no account and no payment; the prompt is copied with one click and pasted into your preferred AI tool.
+PromptVault is a library of prompts for artificial intelligence tools, organised by category (writing, marketing, video and audio, design, programming, etc.). According to the app's "About" page, it contains over 500 prompts in 63 categories. Everything is a single `index.html` file, with no account and no payment; the prompt is copied with one click and pasted into your preferred AI tool.
 
 ## Features
 
 - Search through prompts, with the **Ctrl+K** shortcut (or Cmd+K) to move the cursor into the search field.
 - Navigation by categories and subcategories, in a side panel (on narrow screens it opens with the ☰ button).
 - Sorting: "Default", "A→Z", "Z→A".
-- **[PLACEHOLDER] filling** in the prompt window: all 502 prompts contain slots such as `[TOPIC]`; the "Fill in the blanks" panel generates a field for each one, the preview updates live, and "Copy prompt" copies the filled-in text (the values are not saved anywhere).
+- **[PLACEHOLDER] filling** in the prompt window: all 526 prompts contain slots such as `[TOPIC]`; the "Fill in the blanks" panel generates a field for each one, the preview updates live, and "Copy prompt" copies the filled-in text (the values are not saved anywhere).
 - **Answer in the interface language** (languages ≠ English): an option in the prompt window that appends the sentence "Please write your answer in <language>." at the end; the prompt itself stays in English. The new texts are translated into the 16 languages.
 - **Copy prompt** button in the detail window of each prompt, plus a **Copy** button on the card.
 - Light / dark theme (☀️ Light / 🌙 Dark button); on first run it follows the system preference.
@@ -91,7 +91,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## English summary
 
-PromptVault is a single-file, client-side library of AI prompts (500+ across 62 categories per its About page) with search (Ctrl+K), sorting, one-click copy, light/dark theme and 16 UI languages. It stores only theme, sidebar width, language and your favorites list in localStorage and loads no third-party resources; external links open only on click. Works offline when downloaded; the optional PWA feature needs HTTPS. Licensed MIT.
+PromptVault is a single-file, client-side library of AI prompts (500+ across 63 categories per its About page) with search (Ctrl+K), sorting, one-click copy, light/dark theme and 16 UI languages. It stores only theme, sidebar width, language and your favorites list in localStorage and loads no third-party resources; external links open only on click. Works offline when downloaded; the optional PWA feature needs HTTPS. Licensed MIT.
 
 ## History / Changelog
 
@@ -123,6 +123,6 @@ fff-kit 1.1.4: touch targets and minimum text size; touch targets and text size 
 - Prompt window: interactive filling of `[PLACEHOLDER]`s (copying with the filled-in values) and an "answer in the interface language" option, in 15 languages; tested in Chromium (preview, clipboard, 360 px with no horizontal scroll).
 - CSP: `script-src` on SHA-256 hash, without `'unsafe-inline'`.
 - The 23 `onclick`/`onchange` attributes in the HTML were replaced with a delegated listener (`data-act`); behaviour unchanged (verified: menu, search, prompt window, copy, language, themes, legal windows).
-- The sidebar counters (categories and subcategories) now follow the active search, so they match the displayed results; without a search they remain the totals (502 prompts, 62 categories, 162 subcategories).
-- In languages other than English a translated note appears: the interface is translated, but the prompt texts remain in English (translating the 502 prompts into 14 languages has not been done).
+- The sidebar counters (categories and subcategories) now follow the active search, so they match the displayed results; without a search they remain the totals (526 prompts, 63 categories, 162 subcategories).
+- In languages other than English a translated note appears: the interface is translated, but the prompt texts remain in English (translating the 526 prompts into 14 languages has not been done).
 - `aside` for the donation pill (axe: 0 violations).

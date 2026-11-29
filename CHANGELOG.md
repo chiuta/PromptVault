@@ -1,5 +1,12 @@
 # Jurnal de modificări
 
+## 2.4.0 — 2026-11-29
+
+- Nou: **colecții pe roluri, cu prompturi scrise direct în română** — secțiunea „Prompturi în română · pe roluri” (a 63-a categorie) cu 8 roluri (profesor, administrație publică, jurnalist și redactor, antreprenor și PFA, programator, student și cercetător, traducător și redactor tehnic, proiecte și ONG) × 3 prompturi = 24 de prompturi noi, toate cu câmpuri `[CÂMP]` completabile în panoul „Completează câmpurile” existent. Fiecare prompt cere asistentului să nu inventeze fapte și să marcheze ce trebuie verificat; cele cu subiect fiscal sau juridic trimit explicit la contabil sau jurist. Nu conțin afirmații medicale.
+- Numele secțiunii și al rolurilor sunt traduse în cele 15 limbi ale catalogului (neromânele, asistate de AI); textele prompturilor rămân în română, ca restul bibliotecii care rămâne în engleză.
+- Totalul devine 526 de prompturi în 63 de categorii; textele „62 de categorii” din pagina „Despre”, meta și JSON-LD (toate limbile) și din README-uri au fost actualizate.
+- Test nou: `tests/roles-ro.test.mjs`. Câmpurile parametrizabile și categoriile proprii existau deja (șabloane `{{variabilă|implicit}}`, „Prompturile mele”).
+
 ## 2.3.3 — 2026-11-19
 
 - `<meta charset>` este acum primul element din `<head>`, în primii 1024 de octeți, cum cere specificația HTML; înainte îl depărta un comentariu-banner de câțiva KB, deci declarația codificării era în afara ferestrei pe care browserele o citesc înainte de analiză (constatat de analiza statică din 19 noiembrie 2026; nu s-a observat o afișare greșită în Chrome)

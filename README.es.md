@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versión:** 2.3.3 · **Última actualización:** 2026-11-22
+**Versión:** 2.4.0 · **Última actualización:** 2026-11-29
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar** + 8 más
 
@@ -14,14 +14,14 @@ Una biblioteca gratuita de prompts de IA, en un único archivo HTML, con búsque
 
 ## Qué es
 
-PromptVault es una biblioteca de prompts para herramientas de inteligencia artificial, organizada por categorías (escritura, marketing, vídeo y audio, diseño, programación, etc.). Según la página «About» de la aplicación, contiene más de 500 prompts en 62 categorías. Todo es un único archivo `index.html`, sin cuenta y sin pago; el prompt se copia con un clic y se pega en la herramienta de IA que prefieras.
+PromptVault es una biblioteca de prompts para herramientas de inteligencia artificial, organizada por categorías (escritura, marketing, vídeo y audio, diseño, programación, etc.). Según la página «About» de la aplicación, contiene más de 500 prompts en 63 categorías. Todo es un único archivo `index.html`, sin cuenta y sin pago; el prompt se copia con un clic y se pega en la herramienta de IA que prefieras.
 
 ## Funciones
 
 - Búsqueda en los prompts, con el atajo **Ctrl+K** (o Cmd+K) para mover el cursor al campo de búsqueda.
 - Navegación por categorías y subcategorías, en un panel lateral (en pantallas estrechas se abre con el botón ☰).
 - Ordenación: «Default», «A→Z», «Z→A».
-- **Relleno de [PLACEHOLDER]** en la ventana del prompt: los 502 prompts contienen huecos del tipo `[TOPIC]`; el panel «Completa los huecos» genera un campo para cada uno, la vista previa se actualiza en vivo y «Copy prompt» copia el texto completado (los valores no se guardan en ningún sitio).
+- **Relleno de [PLACEHOLDER]** en la ventana del prompt: los 526 prompts contienen huecos del tipo `[TOPIC]`; el panel «Completa los huecos» genera un campo para cada uno, la vista previa se actualiza en vivo y «Copy prompt» copia el texto completado (los valores no se guardan en ningún sitio).
 - **Respuesta en el idioma de la interfaz** (idiomas ≠ inglés): opción en la ventana del prompt que añade al final la frase «Please write your answer in <idioma>.»; el prompt en sí sigue en inglés. Los textos nuevos están traducidos a los 16 idiomas.
 - Botón **Copy prompt** (Copiar el prompt) en la ventana de detalle de cada prompt, además de un botón **Copy** en la tarjeta.
 - Tema claro / oscuro (botón ☀️ Light / 🌙 Dark); en la primera ejecución sigue la preferencia del sistema.
@@ -72,7 +72,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumen
 
-PromptVault es una biblioteca de prompts de IA de un único archivo, del lado del cliente (más de 500 en 62 categorías según su página Acerca de), con búsqueda (Ctrl+K), ordenación, copia con un clic, tema claro/oscuro e interfaz en 16 idiomas. Solo guarda en localStorage el tema, el ancho de la barra lateral, el idioma y tu lista de favoritos, y no carga recursos de terceros; los enlaces externos se abren solo al hacer clic. Funciona sin conexión una vez descargado; la función PWA opcional requiere HTTPS. Licencia MIT.
+PromptVault es una biblioteca de prompts de IA de un único archivo, del lado del cliente (más de 500 en 63 categorías según su página Acerca de), con búsqueda (Ctrl+K), ordenación, copia con un clic, tema claro/oscuro e interfaz en 16 idiomas. Solo guarda en localStorage el tema, el ancho de la barra lateral, el idioma y tu lista de favoritos, y no carga recursos de terceros; los enlaces externos se abren solo al hacer clic. Funciona sin conexión una vez descargado; la función PWA opcional requiere HTTPS. Licencia MIT.
 
 ## Historial / Changelog
 
@@ -104,6 +104,6 @@ fff-kit 1.1.4: objetivos táctiles y tamaño mínimo de texto; objetivos táctil
 - Ventana del prompt: relleno interactivo de los `[PLACEHOLDER]` (copia con los valores introducidos) y opción «responder en el idioma de la interfaz», en 15 idiomas; probado en Chromium (vista previa, portapapeles, 360 px sin desplazamiento horizontal).
 - CSP: `script-src` con hash SHA-256, sin `'unsafe-inline'`.
 - Los 23 atributos `onclick`/`onchange` del HTML se sustituyeron por un oyente delegado (`data-act`); comportamiento sin cambios (verificado: menú, búsqueda, ventana del prompt, copia, idioma, temas, ventanas legales).
-- Los contadores de la barra lateral (categorías y subcategorías) siguen ahora la búsqueda activa, por lo que coinciden con los resultados mostrados; sin búsqueda se mantienen los totales (502 prompts, 62 categorías, 162 subcategorías).
-- En los idiomas distintos del inglés aparece una nota traducida: la interfaz está traducida, pero los textos de los prompts siguen en inglés (no se ha hecho la traducción de los 502 prompts a 14 idiomas).
+- Los contadores de la barra lateral (categorías y subcategorías) siguen ahora la búsqueda activa, por lo que coinciden con los resultados mostrados; sin búsqueda se mantienen los totales (526 prompts, 63 categorías, 162 subcategorías).
+- En los idiomas distintos del inglés aparece una nota traducida: la interfaz está traducida, pero los textos de los prompts siguen en inglés (no se ha hecho la traducción de los 526 prompts a 14 idiomas).
 - `aside` para la píldora de donaciones (axe: 0 infracciones).

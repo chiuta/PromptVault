@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version :** 2.3.3 · **Dernière mise à jour :** 2026-11-22
+**Version :** 2.4.0 · **Dernière mise à jour :** 2026-11-29
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar** + 8 autres
 
@@ -21,7 +21,7 @@ PromptVault est une bibliothèque de prompts pour les outils d'intelligence arti
 - Recherche dans les prompts, avec le raccourci **Ctrl+K** (ou Cmd+K) pour placer le curseur dans le champ de recherche.
 - Navigation par catégories et sous-catégories, dans un panneau latéral (sur les écrans étroits, il s'ouvre avec le bouton ☰).
 - Tri : « Default », « A→Z », « Z→A ».
-- **Remplissage des [PLACEHOLDER]** dans la fenêtre du prompt : les 502 prompts contiennent tous des emplacements du type `[TOPIC]` ; le panneau « Compléter les blancs » génère un champ pour chacun, l'aperçu se met à jour en direct, et « Copy prompt » copie le texte complété (les valeurs ne sont enregistrées nulle part).
+- **Remplissage des [PLACEHOLDER]** dans la fenêtre du prompt : les 526 prompts contiennent tous des emplacements du type `[TOPIC]` ; le panneau « Compléter les blancs » génère un champ pour chacun, l'aperçu se met à jour en direct, et « Copy prompt » copie le texte complété (les valeurs ne sont enregistrées nulle part).
 - **Réponse dans la langue de l'interface** (langues ≠ anglais) : option dans la fenêtre du prompt qui ajoute à la fin la phrase « Please write your answer in <langue>. » ; le prompt lui-même reste en anglais. Les nouveaux textes sont traduits dans les 16 langues.
 - Bouton **Copy prompt** (Copier le prompt) dans la fenêtre de détail de chaque prompt, ainsi qu'un bouton **Copy** sur la carte.
 - Thème clair / sombre (bouton ☀️ Light / 🌙 Dark) ; au premier lancement, la préférence du système est suivie.
@@ -104,6 +104,6 @@ fff-kit 1.1.4 : cibles tactiles et taille de texte minimale; cibles tactiles et 
 - Fenêtre du prompt : remplissage interactif des `[PLACEHOLDER]` (copie avec les valeurs saisies) et option « répondre dans la langue de l'interface », dans 15 langues ; testé dans Chromium (aperçu, presse-papiers, 360 px sans défilement horizontal).
 - CSP : `script-src` sur hachage SHA-256, sans `'unsafe-inline'`.
 - Les 23 attributs `onclick`/`onchange` du HTML ont été remplacés par un écouteur délégué (`data-act`) ; comportement inchangé (vérifié : menu, recherche, fenêtre du prompt, copie, langue, thèmes, fenêtres légales).
-- Les compteurs de la barre latérale (catégories et sous-catégories) suivent désormais la recherche active, et correspondent donc aux résultats affichés ; sans recherche, ils restent les totaux (502 prompts, 62 catégories, 162 sous-catégories).
-- Dans les langues autres que l'anglais, une note traduite apparaît : l'interface est traduite, mais les textes des prompts restent en anglais (la traduction des 502 prompts en 14 langues n'a pas été faite).
+- Les compteurs de la barre latérale (catégories et sous-catégories) suivent désormais la recherche active, et correspondent donc aux résultats affichés ; sans recherche, ils restent les totaux (526 prompts, 62 catégories, 162 sous-catégories).
+- Dans les langues autres que l'anglais, une note traduite apparaît : l'interface est traduite, mais les textes des prompts restent en anglais (la traduction des 526 prompts en 14 langues n'a pas été faite).
 - `aside` pour la pastille de don (axe : 0 violation).
