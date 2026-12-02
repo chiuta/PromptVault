@@ -58,7 +58,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Alle Prompts, Texte 
 
 ## Lizenz
 
-MIT — siehe die Datei LICENSE.
+Apache-2.0 — siehe die Datei LICENSE.
 
 Die Texte „About“ und „Terms“ in der Oberfläche (in allen 16 Sprachen) nennen jetzt dieselbe Lizenz, MIT.
 
@@ -72,7 +72,7 @@ Alexio — Alexandru-Ionuț Chiuță. Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-PromptVault ist eine clientseitige Bibliothek von KI-Prompts in einer einzigen Datei (laut Info-Seite über 500 in 62 Kategorien) mit Suche (Strg+K), Sortierung, Kopieren mit einem Klick, hellem/dunklem Design und 16 Oberflächensprachen. Im localStorage werden nur Design, Seitenleistenbreite, Sprache und deine Favoritenliste gespeichert; es werden keine Ressourcen von Dritten geladen; externe Links öffnen sich nur per Klick. Funktioniert offline, wenn heruntergeladen; die optionale PWA-Funktion benötigt HTTPS. MIT-lizenziert.
+PromptVault ist eine clientseitige Bibliothek von KI-Prompts in einer einzigen Datei (laut Info-Seite über 500 in 62 Kategorien) mit Suche (Strg+K), Sortierung, Kopieren mit einem Klick, hellem/dunklem Design und 16 Oberflächensprachen. Im localStorage werden nur Design, Seitenleistenbreite, Sprache und deine Favoritenliste gespeichert; es werden keine Ressourcen von Dritten geladen; externe Links öffnen sich nur per Klick. Funktioniert offline, wenn heruntergeladen; die optionale PWA-Funktion benötigt HTTPS. Apache-2.0-lizenziert.
 
 ## Verlauf / Changelog
 

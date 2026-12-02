@@ -58,7 +58,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Minden prom
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 A felületen található „About” és „Terms” szövegek (mind a 16 nyelven) most már ugyanazt a licencet, az MIT-t jelölik meg.
 

@@ -77,7 +77,7 @@ Descarcă `index.html` și deschide-l în browser. Toate prompturile, textele ș
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 Textele „About” și „Terms” din interfață (toate cele 16 limbi) indică acum aceeași licență, MIT.
 
@@ -91,7 +91,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## Rezumat
 
-PromptVault este o bibliotecă de prompturi AI în partea clientului, într-un singur fișier (peste 500 în 62 de categorii, conform paginii „Despre”), cu căutare (Ctrl+K), sortare, copiere cu un clic, temă luminoasă/întunecată și 16 limbi de interfață. Stochează în localStorage doar tema, lățimea barei laterale, limba și lista de favorite și nu încarcă resurse terțe; linkurile externe se deschid doar la clic. Funcționează offline după descărcare; funcția PWA opțională necesită HTTPS. Licență MIT.
+PromptVault este o bibliotecă de prompturi AI în partea clientului, într-un singur fișier (peste 500 în 62 de categorii, conform paginii „Despre”), cu căutare (Ctrl+K), sortare, copiere cu un clic, temă luminoasă/întunecată și 16 limbi de interfață. Stochează în localStorage doar tema, lățimea barei laterale, limba și lista de favorite și nu încarcă resurse terțe; linkurile externe se deschid doar la clic. Funcționează offline după descărcare; funcția PWA opțională necesită HTTPS. Licență Apache-2.0.
 
 ## Istoric / Changelog
 

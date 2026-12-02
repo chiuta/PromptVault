@@ -77,7 +77,7 @@ Download `index.html` and open it in a browser. All prompts, texts and languages
 
 ## Licence
 
-MIT — see the LICENSE file.
+Apache-2.0 — see the LICENSE file.
 
 The "About" and "Terms" texts in the interface (all 16 languages) now indicate the same licence, MIT.
 
@@ -91,7 +91,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## English summary
 
-PromptVault is a single-file, client-side library of AI prompts (500+ across 62 categories per its About page) with search (Ctrl+K), sorting, one-click copy, light/dark theme and 16 UI languages. It stores only theme, sidebar width, language and your favorites list in localStorage and loads no third-party resources; external links open only on click. Works offline when downloaded; the optional PWA feature needs HTTPS. Licensed MIT.
+PromptVault is a single-file, client-side library of AI prompts (500+ across 62 categories per its About page) with search (Ctrl+K), sorting, one-click copy, light/dark theme and 16 UI languages. It stores only theme, sidebar width, language and your favorites list in localStorage and loads no third-party resources; external links open only on click. Works offline when downloaded; the optional PWA feature needs HTTPS. Licensed Apache-2.0.
 
 ## History / Changelog
 
