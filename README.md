@@ -79,11 +79,11 @@ Download `index.html` and open it in a browser. All prompts, texts and languages
 
 Apache-2.0 — see the LICENSE file.
 
-The "About" and "Terms" texts in the interface (all 16 languages) now indicate the same licence, MIT.
+The "About" and "Terms" texts in the interface (all 16 languages) now indicate the same licence, Apache-2.0.
 
 ## Audit
 
-Audit: 2026-10-10 — the network/storage claims in the README match the code (the only `fetch` is in the locally generated service worker, for the same origin; CSP `connect-src 'none'`). The licence on the page was unified across all languages (2026-10-11; currently MIT); the footer disclaimer note is now translated into the 15 languages.
+Audit: 2026-10-10 — the network/storage claims in the README match the code (the only `fetch` is in the locally generated service worker, for the same origin; CSP `connect-src 'none'`). The licence on the page was unified across all languages (2026-10-11; currently Apache-2.0); the footer disclaimer note is now translated into the 15 languages.
 
 ## Author
 

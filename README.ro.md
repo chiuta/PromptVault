@@ -79,11 +79,11 @@ Descarcă `index.html` și deschide-l în browser. Toate prompturile, textele ș
 
 Apache-2.0 — vezi fișierul LICENSE.
 
-Textele „About” și „Terms” din interfață (toate cele 16 limbi) indică acum aceeași licență, MIT.
+Textele „About” și „Terms” din interfață (toate cele 16 limbi) indică acum aceeași licență, Apache-2.0.
 
 ## Audit
 
-Audit: 2026-10-10 — afirmațiile de rețea/stocare din README corespund codului (singurul `fetch` este în service worker-ul generat local, pentru aceeași origine; CSP `connect-src 'none'`). Licența din pagină a fost unificată în toate limbile (2026-10-11; în prezent MIT); nota de subsol cu disclaimer este acum tradusă în cele 15 limbi.
+Audit: 2026-10-10 — afirmațiile de rețea/stocare din README corespund codului (singurul `fetch` este în service worker-ul generat local, pentru aceeași origine; CSP `connect-src 'none'`). Licența din pagină a fost unificată în toate limbile (2026-10-11; în prezent Apache-2.0); nota de subsol cu disclaimer este acum tradusă în cele 15 limbi.
 
 ## Autor
 

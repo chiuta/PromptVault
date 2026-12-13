@@ -60,11 +60,11 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Minden prom
 
 Apache-2.0 — lásd a LICENSE fájlt.
 
-A felületen található „About” és „Terms” szövegek (mind a 16 nyelven) most már ugyanazt a licencet, az MIT-t jelölik meg.
+A felületen található „About” és „Terms” szövegek (mind a 16 nyelven) most már ugyanazt a licencet, az Apache-2.0-t jelölik meg.
 
 ## Audit
 
-Audit: 2026-10-10 — a README hálózatra és tárolásra vonatkozó állításai megfelelnek a kódnak (az egyetlen `fetch` a helyben generált service workerben van, azonos eredetre; CSP `connect-src 'none'`). Az oldalon szereplő licencet minden nyelven egységesítették (2026-10-11; jelenleg MIT); a lábléc jogi nyilatkozata most már mind a 15 nyelvre le van fordítva.
+Audit: 2026-10-10 — a README hálózatra és tárolásra vonatkozó állításai megfelelnek a kódnak (az egyetlen `fetch` a helyben generált service workerben van, azonos eredetre; CSP `connect-src 'none'`). Az oldalon szereplő licencet minden nyelven egységesítették (2026-10-11; jelenleg Apache-2.0); a lábléc jogi nyilatkozata most már mind a 15 nyelvre le van fordítva.
 
 ## Szerző
 

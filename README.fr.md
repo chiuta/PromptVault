@@ -60,11 +60,11 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. Tous les prompts, te
 
 Apache-2.0 — voir le fichier LICENSE.
 
-Les textes « About » et « Terms » de l'interface (dans les 16 langues) indiquent désormais la même licence, MIT.
+Les textes « About » et « Terms » de l'interface (dans les 16 langues) indiquent désormais la même licence, Apache-2.0.
 
 ## Audit
 
-Audit : 2026-10-10 — les affirmations du README sur le réseau et le stockage correspondent au code (le seul `fetch` se trouve dans le service worker généré localement, pour la même origine ; CSP `connect-src 'none'`). La licence affichée dans la page a été unifiée dans toutes les langues (2026-10-11 ; actuellement MIT) ; la note de pied de page avec l'avertissement est maintenant traduite dans les 15 langues.
+Audit : 2026-10-10 — les affirmations du README sur le réseau et le stockage correspondent au code (le seul `fetch` se trouve dans le service worker généré localement, pour la même origine ; CSP `connect-src 'none'`). La licence affichée dans la page a été unifiée dans toutes les langues (2026-10-11 ; actuellement Apache-2.0) ; la note de pied de page avec l'avertissement est maintenant traduite dans les 15 langues.
 
 ## Auteur
 

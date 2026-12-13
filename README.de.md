@@ -60,11 +60,11 @@ Lade `index.html` herunter und öffne sie in einem Browser. Alle Prompts, Texte 
 
 Apache-2.0 — siehe die Datei LICENSE.
 
-Die Texte „About“ und „Terms“ in der Oberfläche (in allen 16 Sprachen) nennen jetzt dieselbe Lizenz, MIT.
+Die Texte „About“ und „Terms“ in der Oberfläche (in allen 16 Sprachen) nennen jetzt dieselbe Lizenz, Apache-2.0.
 
 ## Audit
 
-Audit: 2026-10-10 — Die Aussagen der README zu Netzwerk und Speicher stimmen mit dem Code überein (das einzige `fetch` steckt im lokal erzeugten Service Worker, für dieselbe Origin; CSP `connect-src 'none'`). Die auf der Seite angegebene Lizenz wurde in allen Sprachen vereinheitlicht (2026-10-11; derzeit MIT); der Haftungsausschluss in der Fußzeile ist jetzt in alle 15 Sprachen übersetzt.
+Audit: 2026-10-10 — Die Aussagen der README zu Netzwerk und Speicher stimmen mit dem Code überein (das einzige `fetch` steckt im lokal erzeugten Service Worker, für dieselbe Origin; CSP `connect-src 'none'`). Die auf der Seite angegebene Lizenz wurde in allen Sprachen vereinheitlicht (2026-10-11; derzeit Apache-2.0); der Haftungsausschluss in der Fußzeile ist jetzt in alle 15 Sprachen übersetzt.
 
 ## Autor
 
