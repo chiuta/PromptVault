@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nepublicat
+
+- Nou: export favorite în Markdown (buton în vizualizarea Favorite, 16 limbi); tasta «/» focusează căutarea, Esc în câmpul de căutare îl golește; test nou `tests/favorites-export.test.mjs`.
+
 ## 2.3.5 — 2026-12-13
 
 - Funcțional: hash-ul CSP al scriptului principal recalculat (scriptul era blocat); SEO: canonical, Open Graph, JSON-LD, hreflang către domeniul propriu, robots.txt, sitemap.xml.

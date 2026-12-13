@@ -16,8 +16,8 @@
     "__t",
     "promptvault.lang"
   ],
-  "sizeBytes": 1689247,
-  "sha256": "6b46d9e6e9c622cecd6689107f3ef204ae57675d41f922931717b55efdf28ff4",
+  "sizeBytes": 1692256,
+  "sha256": "0ce9cf0fd02d6b8ad1f3c7870943d3d07c494bb217792d6140c2b3facdc09b13",
   "csp": {
     "present": true,
     "directives": {
@@ -70,7 +70,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
